@@ -15,13 +15,14 @@ void LIGHT_SENSOR_INIT(void) {
 }
 
 void LIGHT_SENSOR_TASK(void) {
+    //char ADC_STRING_BUFFER[10]; 
     uint16_t ADC_BYTE = LIGHT_SENSOR_READ(LIGHT_SENSOR_PIN);  
 
     uint8_t MOST_MEANINGFUL_BYTE = (ADC_BYTE >> 8) & 0xFF; 
     uint8_t LEAST_MEANINGFUL_BYTE = ADC_BYTE & 0xFF;        
     
     //ITOA(ADC_BYTE, ADC_STRING_BUFFER);
-    //USART_SEND_STRING(ADC_STRING_BUFFER); 
+    //USART_SEND_STRING(ADC_STRING_BUFFER);  These things are commented so when these bug, i can just do an ITOA thing amnd find the buug 
 
     /*
     *When lain iwakura ATmega328P bot reads the character 'L' coming, it will expect the next sequence of incoming bytes in the Serial port to be 
