@@ -8,7 +8,6 @@ void SETUP_RECEIVER_AND_SENDER() {
     if ((UCSR0B & (1 << TXEN0)) && (UCSR0B & (1 << RXEN0))) {
         return;
     }
-    
 
     UCSR0B |= (1 << TXEN0) | (1 << RXEN0);
     UCSR0B |= (1 << RXCIE0);  

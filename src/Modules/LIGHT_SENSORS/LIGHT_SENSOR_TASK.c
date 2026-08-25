@@ -17,7 +17,7 @@ void LIGHT_SENSOR_INIT(void) {
 void LIGHT_SENSOR_TASK(void) {
     //char ADC_STRING_BUFFER[10]; 
     uint16_t ADC_BYTE = LIGHT_SENSOR_READ(LIGHT_SENSOR_PIN);  
-
+    // 0000 0000 0000 0000
     uint8_t MOST_MEANINGFUL_BYTE = (ADC_BYTE >> 8) & 0xFF; 
     uint8_t LEAST_MEANINGFUL_BYTE = ADC_BYTE & 0xFF;        
     

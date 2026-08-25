@@ -4,7 +4,7 @@
 
 void LED_CALLBACK() {
 
-   if (TimesPressedVAR < 0 || TimesPressedVAR >= 3) {
+   if (TimesPressedVAR < 0 || TimesPressedVAR >= 3 || IS_LED_GAME_STARTED) {
       return; 
    }
 

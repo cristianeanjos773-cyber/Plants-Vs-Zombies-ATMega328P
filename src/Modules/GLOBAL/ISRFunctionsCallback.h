@@ -3,6 +3,7 @@
 #include "Modules/BUTTONS/BUTTONElectricityModule.h"
 #include "Modules/utils/ControlElectricity.h"
 #include "Modules/LED/LEDElectricityModule.h"
+#include "Modules/GLOBAL/GLOBAL_VARIABLES.h"
 #include <avr/io.h>
 #include <stdint.h> 
 

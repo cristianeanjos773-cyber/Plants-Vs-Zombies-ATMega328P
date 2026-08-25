@@ -1,19 +1,5 @@
 #include "BUTTONElectricityModule.h"
 
-#include "Modules/LED/LEDElectricityModule.h"
-#include "Modules/utils/ControlDDR.h"
-#include "Modules/utils/ControlElectricity.h" 
-
-#include "Modules/SERIAL_FOLDER/USART_DRIVE.h"
-#include "Modules/BUZZERS/BUZZER_TASK.h"
-#include "Modules/SERIAL_FOLDER/USART_TASK.h"
-#include "Modules/GLOBAL/GLOBAL_TYPES.h"
-
-#include <avr/io.h>
-#include <avr/interrupt.h> 
-#include <stdio.h>
-#include <util/delay.h>
-#include <stdint.h>
 
 volatile uint8_t TimesPressedVAR = -1; 
 
@@ -60,6 +46,9 @@ void ON_BUTTON_PRESSED(void) {
   IsButtonPressed = CHECK_BUTTON_PHYSICAL_STATS(BUTTON_PIN); 
  
   if (IsButtonPressed == 1 && !ButtonLastState) {
+    
+    char message = 'B'; 
+    USART_SAFE_SEND(&message, LETTER_MODE);
 
     TimesPressedVAR++;
 
@@ -70,10 +59,7 @@ void ON_BUTTON_PRESSED(void) {
     }
 
     else { 
-      char message = 'B'; 
-      
       BUZZER_DEFINE_TASK(BUZZER_FAST_BIP, 1, BUZZER_MODE_BIP);    
-      USART_SAFE_SEND(&message, LETTER_MODE);
     }  
 
   }
