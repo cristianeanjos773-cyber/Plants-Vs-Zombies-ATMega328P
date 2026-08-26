@@ -32,7 +32,7 @@ static inline void PUT_ELECTRICITY(volatile uint8_t *PORT_ID, uint8_t PIN_ID) {
 
 }
 
-static inline void InvertElectricity(volatile uint8_t *PORT_ID, uint8_t PIN_ID) {
+static inline void INVERT_ELECTRICITY(volatile uint8_t *PORT_ID, uint8_t PIN_ID) {
 
   if (!(CHECK_ELECTRICITY(PORT_ID, PIN_ID))) {
     return; 
