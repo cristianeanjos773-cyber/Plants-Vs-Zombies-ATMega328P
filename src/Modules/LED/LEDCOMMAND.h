@@ -5,9 +5,9 @@
 #include "LEDElectricityModule.h"
 
 static inline void TURN_OFF_COMMAND_LED_func() {
-    PutElectricity(&PORTD, BOT_CONTROLLED_LED); 
+    PUT_ELECTRICITY(&PORTD, BOT_CONTROLLED_LED); 
 }
 
 static inline void TURN_ON_COMMAND_LED_func() {
-    RemoveElectricity(&PORTD, BOT_CONTROLLED_LED);
+    REMOVE_ELECTRICITY(&PORTD, BOT_CONTROLLED_LED);
 }

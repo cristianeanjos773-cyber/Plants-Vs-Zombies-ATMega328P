@@ -27,7 +27,7 @@ uint8_t CHECK_BUTTON_PHYSICAL_STATS(uint8_t PIN_ID) {
 
 void (*REACTORS[])(volatile uint8_t *PORT_ID, uint8_t PIN_ID) = {
   InvertElectricity, 
-  PutElectricity,   
+  PUT_ELECTRICITY,   
   InvertElectricity, 
 }   ;
 

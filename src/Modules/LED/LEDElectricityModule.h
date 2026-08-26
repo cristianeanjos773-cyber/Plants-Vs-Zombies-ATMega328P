@@ -16,6 +16,7 @@
 #include "util/delay.h"
 #include <stdint.h>
 #include "Modules/GLOBAL/PINS_DEFINITIONS.h"
+#include "Modules/GLOBAL/GLOBAL_VARIABLES.h"
 #include <avr/io.h>
 
 typedef struct {
@@ -31,6 +32,7 @@ extern void (*REACTORS[3])(volatile uint8_t *PORT_ID, uint8_t PIN_ID);
 void TURN_OFF_ALL_LEDS(LED_PINS LED_ARRAY[], int ARRAY_AMOUNT); 
 void TASK_BUTTON_LED(); 
 void TASK_LED_WARN_COMMUNICATION_STATUS(void);
-int ReturnLEDElectricityStatus(volatile uint8_t *PORT_CHECK_ID, uint8_t PIN_ID); 
+
+
 
 #endif 

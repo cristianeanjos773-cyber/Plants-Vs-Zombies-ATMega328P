@@ -9,7 +9,7 @@
 
 #include "Modules/SERIAL_FOLDER/USART_DRIVE.h"
 
-#include "Modules/GLOBAL/ISRFunctionsCallback.h"
+//#include "Modules/GLOBAL/ISRFunctionsCallback.h"
 #include "Modules/GLOBAL/TASK_SCHEDULER.h"
 #include "Modules/GLOBAL/PINS_DEFINITIONS.h"
 

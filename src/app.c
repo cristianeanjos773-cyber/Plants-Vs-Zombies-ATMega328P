@@ -9,8 +9,8 @@ void APP_SET_PINS() {
   SetPinAsInput(&DDRB, BUTTON_PIN);
 
   SetPinAsOutput(&DDRD, BUZZER_PIN);  
-  PutElectricity(&PORTD, BUZZER_PIN);
-  PutElectricity(&PORTB, BUTTON_PIN);  
+  PUT_ELECTRICITY(&PORTD, BUZZER_PIN);
+  PUT_ELECTRICITY(&PORTB, BUTTON_PIN);  
 
 }
 
