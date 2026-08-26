@@ -4,6 +4,7 @@
 #include <avr/io.h> 
 #include <avr/interrupt.h>
 #include "ON_SERIAL_MESSAGE.h"
+#include "Modules/GLOBAL/GLOBAL_DEFINITIONS.h"
 
 #define SINGLE_LETTER_MODE 0 
 #define STRING_MODE 1 

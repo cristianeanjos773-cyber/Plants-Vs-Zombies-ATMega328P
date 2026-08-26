@@ -10,8 +10,9 @@
 #include "Modules/LIGHT_SENSORS/LIGHT_SENSOR_TASK.h"
 
 #include "Modules/SERIAL_FOLDER/USART_TASK.h"
+#include "Modules/MiniGames/LedGame/LedGame.h"
 
-#define TOTAL_TASKS 6 
+#define TOTAL_TASKS 7
 
 extern TASK_CONFIG TASK_SYSTEMS[TOTAL_TASKS]; 
 

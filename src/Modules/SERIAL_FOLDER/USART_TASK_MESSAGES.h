@@ -6,4 +6,5 @@
 
 #define LIGHT_MESSAGE 'L'
 #define BUTTON_MESSAGE 'B'
+#define RIGHT_NUMBER_MESSAGE 'R'
 #define CONNECTION_ESTABLISHED 'C' 

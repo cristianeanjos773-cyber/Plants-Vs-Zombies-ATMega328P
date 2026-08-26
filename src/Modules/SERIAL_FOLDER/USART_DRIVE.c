@@ -1,7 +1,7 @@
 #include <avr/io.h> 
 #include <avr/interrupt.h>
 #include "USART_DRIVE.h"
-#define BUFFER_SIZE 64   
+#define BUFFER_SIZE 64    
 
 void SETUP_RECEIVER_AND_SENDER() {
     
@@ -42,13 +42,14 @@ ISR(USART_UDRE_vect) {
 char USART_READ() {
 
     if (RX_index_in == RX_index_out) {
-        return 0; 
+        return USART_NULL_READ; 
     }
-
     
     char MESSAGE = RX_BUFFER[RX_index_out];
+
     ON_SERIAL_MESSAGE(MESSAGE); 
     RX_index_out = (RX_index_out + 1) % BUFFER_SIZE;  
+    
     return MESSAGE; 
 
 }
