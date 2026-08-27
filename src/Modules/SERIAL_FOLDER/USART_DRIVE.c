@@ -1,6 +1,8 @@
 #include <avr/io.h> 
 #include <avr/interrupt.h>
 #include "USART_DRIVE.h"
+#include "Modules/utils/itoa.h"
+
 #define BUFFER_SIZE 64    
 
 void SETUP_RECEIVER_AND_SENDER() {
@@ -45,8 +47,8 @@ char USART_READ() {
         return USART_NULL_READ; 
     }
     
+    //char ADC_STRING_BUFFER[10];
     char MESSAGE = RX_BUFFER[RX_index_out];
-
     ON_SERIAL_MESSAGE(MESSAGE); 
     RX_index_out = (RX_index_out + 1) % BUFFER_SIZE;  
     

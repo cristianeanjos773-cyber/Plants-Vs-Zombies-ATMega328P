@@ -12,7 +12,7 @@
 #include "Modules/SERIAL_FOLDER/USART_TASK.h"
 #include "Modules/MiniGames/LedGame/LedGame.h"
 
-#define TOTAL_TASKS 7
+#define TOTAL_TASKS 6
 
 extern TASK_CONFIG TASK_SYSTEMS[TOTAL_TASKS]; 
 

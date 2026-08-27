@@ -11,4 +11,6 @@
 #include "Modules/utils/ControlElectricity.h"
 
 
-void LED_GAME_TASK(void); 
+void LED_3_CHOSEN_func(void);
+void LED_4_CHOSEN_func(void); 
+void LED_7_CHOSEN_func(void); 
