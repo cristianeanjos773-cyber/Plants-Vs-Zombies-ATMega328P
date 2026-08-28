@@ -11,4 +11,4 @@ Purpose: This header will store the bytes that represent a function for the on s
 #define LED3_CHOSEN 'X'
 #define LED4_CHOSEN 'Y'
 #define LED7_CHOSEN 'Z'
-#define LED_GAME_END_COMMAND 'H'
+#define LED_GAME_END_COMMAND 'G'
